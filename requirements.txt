@@ -1,0 +1,7 @@
+mss
+easyocr
+openai
+pydantic
+sacrebleu
+pandas
+matplotlib

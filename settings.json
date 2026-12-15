@@ -1,0 +1,8 @@
+{
+  "service": "nrp",
+  "model": "",
+  "local_url": "http://localhost:11434/v1",
+  "ocr_folder": "",
+  "show_original": false,
+  "source": "es"
+}
